@@ -1,0 +1,12 @@
+# Source dataset and reproducible local outputs
+cume.pdf
+ground_truth.json
+
+# Python build artifacts
+__pycache__/
+*.py[cod]
+
+# Local environments and tooling
+.venv/
+venv/
+.pytest_cache/
